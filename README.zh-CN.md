@@ -11,10 +11,6 @@ LightAP 是一个基于 [ActivityPub](https://activitypub.rocks/) 联邦协议�
 
 这是一个 Serverless 项目：整站最终打包成一个 Cloudflare Worker，部署后跑在 Cloudflare Workers 上，前后端来自同一份构建产物。数据落在 D1，长连接用 Durable Objects，异步投递用 Queues。
 
-## 截图
-
-![](./img/zh/img.png)
-
 ## 功能
 
 **联邦**
@@ -305,7 +301,3 @@ LightAP 只实现跑通联邦所必需的部分，以下功能尚未实现：
 - **Mention** —— 通知类型定义中存在，但没有代码会创建它。
 - **`/@username` 路由** —— WebFinger 将其声明为 profile-page 别名，实际只路由了 `/u/[username]`。
 - **PBKDF2 迭代次数** —— 10 万次，低于 OWASP 目前对 PBKDF2-HMAC-SHA256 建议的 60 万次。存储的哈希自带迭代次数，因此日后提高不会使已有密码失效。
-
-## 开源许可
-
-目前还没有确定许可证。

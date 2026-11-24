@@ -11,10 +11,6 @@ LightAP is a decentralized social platform built on the [ActivityPub](https://ac
 
 It is a serverless project: the whole app is bundled into a single Cloudflare Worker, with the frontend and backend served from the same build output and backed by D1, Durable Objects and Queues.
 
-## Screenshots
-
-![](./img/en/img.png)
-
 ## Features
 
 **Federation**
@@ -305,7 +301,3 @@ LightAP implements the subset of ActivityPub required to federate. The following
 - **Mentions** — `Mention` is present in the notification type union, but no code creates one.
 - **`/@username`** — WebFinger advertises it as a profile-page alias; only `/u/[username]` is routed.
 - **PBKDF2 iteration count** — 100,000, below the 600,000 OWASP currently recommends for PBKDF2-HMAC-SHA256. The stored hash records its own iteration count, so raising it later will not invalidate existing passwords.
-
-## License
-
-No license has been chosen yet.
